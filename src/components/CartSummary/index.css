@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.cartSummary-main-box {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  font-family: 'Roboto';
+}
+.checkout-heading {
+  font-size: 24px;
+  font-weight: 600;
+}
+.checkout-paragraph {
+  font-size: 14px;
+  font-weight: 600;
+  color: #616e7c;
+}
